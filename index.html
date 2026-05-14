@@ -1,11 +1,57 @@
+<!-- index.html -->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guia sobre LBI</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+  <header>
+    <h1>Guia sobre a Lei Brasileira de Inclusão</h1>
+    <p>Conheça seus direitos e informações importantes</p>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#direitos">Direitos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <main class="container">
+    <section id="sobre" class="card">
+      <h2>O que é a LBI?</h2>
+      <p>A Lei Brasileira de Inclusão (Lei nº 13.146/2015) promove igualdade, acessibilidade e inclusão para pessoas com deficiência.</p>
+    </section>
+
+    <section id="direitos" class="card">
+      <h2>Direitos Garantidos</h2>
+      <ul>
+        <li>Educação inclusiva</li>
+        <li>Acessibilidade</li>
+        <li>Saúde e transporte acessível</li>
+        <li>Mercado de trabalho</li>
+      </ul>
+      <button onclick="toggleInfo()">Saiba mais</button>
+      <div id="extraInfo">
+        A LBI combate discriminação e garante autonomia e participação social.
+      </div>
+    </section>
+
+    <section id="contato" class="card">
+      <h2>Contato</h2>
+      <p>Busque orientação em órgãos públicos e instituições de apoio.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto de Extensão - Informativo LBI</p>
+  </footer>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
+
+
+
